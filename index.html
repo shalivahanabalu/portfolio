@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bala Krishna Kalavakunta — AI/ML Engineer | Generative AI &amp; LLM Infrastructure</title>
+<meta name="description" content="Bala Krishna Kalavakunta is an AI/ML Engineer with 6+ years building production Generative AI, agentic systems, and MLOps platforms at Meta and Flipkart. Explore experience, projects, and impact.">
+<meta name="keywords" content="Bala Krishna Kalavakunta, AI Engineer, ML Engineer, Generative AI, Agentic AI, LLM Infrastructure, RAG, MLOps, Meta, Flipkart">
+<meta name="author" content="Bala Krishna Kalavakunta">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://kalavakunta.dev/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bala Krishna Kalavakunta — AI/ML Engineer">
+<meta property="og:description" content="AI/ML Engineer with 6+ years building production Generative AI, agentic systems, and MLOps platforms at Meta and Flipkart.">
+<meta property="og:site_name" content="Bala Krishna Kalavakunta">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bala Krishna Kalavakunta — AI/ML Engineer">
+<meta name="twitter:description" content="AI/ML Engineer with 6+ years building production Generative AI, agentic systems, and MLOps platforms at Meta and Flipkart.">
+
+<!-- Favicon: inline SVG monogram -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%2322d3ee' text-anchor='middle'%3EBK%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Bala Krishna Kalavakunta",
+  "jobTitle": "AI/ML Engineer",
+  "worksFor": { "@type": "Organization", "name": "Meta" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Saint Louis University" },
+    { "@type": "CollegeOrUniversity", "name": "MTIET" }
+  ],
+  "email": "mailto:krsnakkalavakunta@gmail.com",
+  "url": "https://kalavakunta.dev/",
+  "sameAs": ["https://linkedin.com/in/kalavakunta"],
+  "address": { "@type": "PostalAddress", "addressLocality": "San Francisco", "addressRegion": "CA" }
+}
+</script>
+
+<style>
+  :root{
+    --bg:#05070d;
+    --bg-2:#080b14;
+    --surface:#0e1320;
+    --surface-2:#121828;
+    --border:rgba(255,255,255,0.08);
+    --border-strong:rgba(255,255,255,0.14);
+    --text-primary:#f2f4f8;
+    --text-secondary:#a7b0c0;
+    --text-muted:#6b7385;
+    --accent:#6366f1;
+    --accent-2:#22d3ee;
+    --accent-soft:rgba(99,102,241,0.12);
+    --good:#34d399;
+    --radius-lg:20px;
+    --radius-md:14px;
+    --radius-sm:10px;
+    --maxw:1180px;
+    --font-head:'Sora', system-ui, sans-serif;
+    --font-body:'Inter', system-ui, sans-serif;
+    --font-mono:'JetBrains Mono', monospace;
+    color-scheme: dark;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth; scroll-padding-top:84px; overflow-x:hidden; width:100%;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+  }
+
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text-primary);
+    font-family:var(--font-body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  ::selection{ background:var(--accent); color:#fff; }
+
+  a{ color:inherit; text-decoration:none; }
+  img{ max-width:100%; display:block; }
+
+  .skip-link{
+    position:absolute; left:12px; top:-60px; z-index:1000;
+    background:var(--accent); color:#fff; padding:10px 16px; border-radius:8px;
+    transition:top .2s ease; font-weight:600;
+  }
+  .skip-link:focus{ top:12px; }
+
+  :focus-visible{ outline:2px solid var(--accent-2); outline-offset:3px; border-radius:4px; }
+
+  .container{ max-width:var(--maxw); margin:0 auto; padding:0 24px; }
+
+  h1,h2,h3,h4{ font-family:var(--font-head); font-weight:700; line-height:1.15; margin:0; letter-spacing:-0.02em; }
+  p{ margin:0; }
+
+  .eyebrow{
+    font-family:var(--font-mono); font-size:13px; letter-spacing:0.08em; text-transform:uppercase;
+    color:var(--accent-2); display:flex; align-items:center; gap:10px; margin-bottom:16px; font-weight:500;
+  }
+  .eyebrow::before{ content:''; width:28px; height:1px; background:var(--accent-2); display:inline-block; }
+
+  .section{ padding:120px 0; position:relative; }
+  .section-head{ max-width:640px; margin-bottom:56px; }
+  .section-head h2{ font-size:clamp(28px,4vw,40px); }
+  .section-head .lead{ margin-top:14px; color:var(--text-secondary); font-size:17px; }
+
+  /* ---------- Progress bar ---------- */
+  #scroll-progress{
+    position:fixed; top:0; left:0; height:3px; background:linear-gradient(90deg,var(--accent),var(--accent-2));
+    z-index:1100; width:0%; transition:width .1s linear;
+  }
+
+  /* ---------- Nav ---------- */
+  header.site-nav{
+    position:fixed; top:0; left:0; right:0; z-index:1000;
+    background:rgba(5,7,13,0.72); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent; transition:border-color .3s ease, background .3s ease;
+  }
+  header.site-nav.scrolled{ border-bottom-color:var(--border); }
+  .nav-inner{ display:flex; align-items:center; justify-content:space-between; height:76px; }
+  .logo{ font-family:var(--font-head); font-weight:700; font-size:19px; display:flex; align-items:center; gap:10px; }
+  .logo-mark{
+    width:34px; height:34px; border-radius:9px; display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2)); font-size:14px; font-weight:800; color:#04070f;
+  }
+  nav.primary-links{ display:flex; gap:34px; }
+  nav.primary-links a{
+    font-size:14.5px; color:var(--text-secondary); font-weight:500; position:relative; padding:6px 0;
+    transition:color .2s ease;
+  }
+  nav.primary-links a::after{
+    content:''; position:absolute; left:0; bottom:0; width:0; height:2px; background:var(--accent-2);
+    transition:width .25s ease;
+  }
+  nav.primary-links a:hover, nav.primary-links a[aria-current="true"]{ color:var(--text-primary); }
+  nav.primary-links a[aria-current="true"]::after, nav.primary-links a:hover::after{ width:100%; }
+
+  .nav-cta{ display:flex; align-items:center; gap:14px; }
+  .nav-cta-buttons{ display:flex; align-items:center; gap:14px; }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    font-family:var(--font-body); font-weight:600; font-size:14.5px; padding:12px 22px; border-radius:999px;
+    cursor:pointer; border:1px solid transparent; transition:transform .2s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease;
+    white-space:nowrap;
+  }
+  .btn:active{ transform:scale(0.97); }
+  .btn-primary{ background:linear-gradient(135deg,var(--accent),#4f46e5); color:#fff; box-shadow:0 8px 24px -8px rgba(99,102,241,0.6); }
+  .btn-primary:hover{ transform:translateY(-2px); box-shadow:0 12px 30px -8px rgba(99,102,241,0.75); }
+  .btn-ghost{ background:transparent; color:var(--text-primary); border-color:var(--border-strong); }
+  .btn-ghost:hover{ background:rgba(255,255,255,0.06); border-color:rgba(255,255,255,0.3); }
+  .btn-sm{ padding:9px 16px; font-size:13.5px; }
+  .btn svg{ width:16px; height:16px; }
+
+  .nav-toggle{
+    display:none; background:none; border:1px solid var(--border-strong); border-radius:8px; padding:8px;
+    color:var(--text-primary); cursor:pointer;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative; padding:190px 0 130px; overflow:hidden; min-height:92vh; display:flex; align-items:center;
+  }
+  .hero-bg{ position:absolute; inset:0; z-index:0; pointer-events:none; }
+  .blob{ position:absolute; border-radius:50%; filter:blur(90px); opacity:0.35; }
+  .blob-1{ width:520px; height:520px; background:var(--accent); top:-160px; left:-120px; animation:float1 18s ease-in-out infinite; }
+  .blob-2{ width:420px; height:420px; background:var(--accent-2); bottom:-140px; right:-100px; animation:float2 22s ease-in-out infinite; }
+  .grid-overlay{
+    position:absolute; inset:0;
+    background-image:linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+    background-size:56px 56px; mask-image:radial-gradient(ellipse 70% 60% at 50% 20%, #000 40%, transparent 100%);
+  }
+  @keyframes float1{ 0%,100%{ transform:translate(0,0);} 50%{ transform:translate(40px,60px);} }
+  @keyframes float2{ 0%,100%{ transform:translate(0,0);} 50%{ transform:translate(-50px,-40px);} }
+
+  .hero-content{ position:relative; z-index:1; max-width:760px; }
+  .hero h1{ font-size:clamp(38px,6vw,64px); margin-bottom:6px; }
+  .hero .role-line{
+    font-family:var(--font-head); font-size:clamp(19px,2.6vw,26px); font-weight:600; color:var(--accent-2);
+    margin-bottom:26px; min-height:1.4em; display:flex; align-items:center; gap:10px;
+  }
+  .role-line .cursor{ display:inline-block; width:2px; height:0.9em; background:var(--accent-2); animation:blink 1s step-end infinite; }
+  @keyframes blink{ 50%{ opacity:0; } }
+
+  .hero p.value-prop{ font-size:18px; color:var(--text-secondary); max-width:620px; margin-bottom:38px; }
+  .hero .cta-row{ display:flex; gap:16px; flex-wrap:wrap; margin-bottom:64px; }
+
+  .hero-stats{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; border-top:1px solid var(--border); padding-top:34px; max-width:820px; }
+  .hero-stats .stat-num{ font-family:var(--font-head); font-size:clamp(24px,3vw,32px); font-weight:800; background:linear-gradient(135deg,#fff,var(--accent-2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero-stats .stat-label{ font-size:13px; color:var(--text-muted); margin-top:4px; }
+
+  .scroll-cue{
+    position:absolute; bottom:36px; left:50%; transform:translateX(-50%); z-index:1;
+    display:flex; flex-direction:column; align-items:center; gap:8px; color:var(--text-muted); font-size:12px;
+    letter-spacing:0.08em; text-transform:uppercase; animation:bob 2.4s ease-in-out infinite;
+  }
+  @keyframes bob{ 0%,100%{ transform:translate(-50%,0);} 50%{ transform:translate(-50%,8px);} }
+
+  /* ---------- Reveal ---------- */
+  [data-reveal]{ opacity:0; transform:translateY(28px); transition:opacity .7s ease, transform .7s ease; }
+  [data-reveal].in-view{ opacity:1; transform:translateY(0); }
+  [data-reveal-delay="1"]{ transition-delay:.08s; }
+  [data-reveal-delay="2"]{ transition-delay:.16s; }
+  [data-reveal-delay="3"]{ transition-delay:.24s; }
+  [data-reveal-delay="4"]{ transition-delay:.32s; }
+
+  /* ---------- About ---------- */
+  .about-grid{ display:grid; grid-template-columns:1.15fr 0.85fr; gap:64px; align-items:start; }
+  .about-text p{ color:var(--text-secondary); font-size:16.5px; margin-bottom:18px; }
+  .about-text p strong{ color:var(--text-primary); font-weight:600; }
+  .facts-card{
+    background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:30px;
+  }
+  .facts-card dl{ margin:0; display:grid; gap:18px; }
+  .facts-card .fact{ display:grid; grid-template-columns:100px 1fr; gap:12px; font-size:14.5px; }
+  .facts-card dt{ color:var(--text-muted); font-weight:500; }
+  .facts-card dd{ margin:0; color:var(--text-primary); font-weight:500; }
+  .facts-card .fact a:hover{ color:var(--accent-2); }
+  .avatar-wrap{ display:flex; justify-content:center; margin-bottom:26px; }
+  .avatar{
+    width:96px; height:96px; border-radius:24px; background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    display:flex; align-items:center; justify-content:center; font-family:var(--font-head); font-size:32px; font-weight:800; color:#04070f;
+    box-shadow:0 20px 40px -14px rgba(99,102,241,0.5);
+  }
+  .avatar img{ width:100%; height:100%; object-fit:cover; border-radius:24px; }
+
+  /* ---------- Skills ---------- */
+  .skill-filters{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:36px; }
+  .filter-btn{
+    font-family:var(--font-body); font-size:13.5px; font-weight:600; padding:9px 18px; border-radius:999px;
+    border:1px solid var(--border-strong); background:transparent; color:var(--text-secondary); cursor:pointer;
+    transition:all .2s ease;
+  }
+  .filter-btn:hover{ border-color:var(--accent-2); color:var(--text-primary); }
+  .filter-btn.active{ background:var(--accent); border-color:var(--accent); color:#fff; }
+
+  .skills-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr)); gap:20px; }
+  .skill-card{
+    background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px;
+    transition:transform .25s ease, border-color .25s ease, background .25s ease;
+  }
+  .skill-card:hover{ transform:translateY(-4px); border-color:var(--border-strong); background:var(--surface-2); }
+  .skill-card h3{ font-size:15.5px; margin-bottom:14px; display:flex; align-items:center; gap:10px; }
+  .skill-card h3 .dot{ width:8px; height:8px; border-radius:50%; background:var(--accent-2); flex-shrink:0; }
+  .tag-row{ display:flex; flex-wrap:wrap; gap:8px; }
+  .tag{
+    font-family:var(--font-mono); font-size:12px; padding:6px 10px; border-radius:7px;
+    background:rgba(99,102,241,0.09); border:1px solid rgba(99,102,241,0.22); color:#c7c9ff;
+  }
+
+  /* ---------- Experience timeline ---------- */
+  .timeline{ position:relative; padding-left:38px; }
+  .timeline::before{ content:''; position:absolute; left:7px; top:6px; bottom:6px; width:2px; background:linear-gradient(var(--accent),var(--accent-2)); opacity:0.35; }
+  .tl-item{ position:relative; margin-bottom:56px; }
+  .tl-item:last-child{ margin-bottom:0; }
+  .tl-dot{
+    position:absolute; left:-38px; top:4px; width:16px; height:16px; border-radius:50%;
+    background:var(--bg); border:2px solid var(--accent-2); box-shadow:0 0 0 5px rgba(34,211,238,0.12);
+  }
+  .tl-head{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:6px; }
+  .tl-role{ font-family:var(--font-head); font-size:20px; font-weight:700; }
+  .tl-date{ font-family:var(--font-mono); font-size:13px; color:var(--accent-2); white-space:nowrap; }
+  .tl-org{ font-size:14.5px; color:var(--text-secondary); margin-bottom:18px; font-weight:500; }
+  .tl-org span{ color:var(--text-muted); }
+  .tl-bullets{ margin:0; padding:0; list-style:none; display:grid; gap:12px; }
+  .tl-bullets li{ position:relative; padding-left:22px; color:var(--text-secondary); font-size:15px; line-height:1.65; }
+  .tl-bullets li::before{ content:'▸'; position:absolute; left:0; top:0; color:var(--accent-2); }
+
+  /* ---------- Projects ---------- */
+  .projects-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr)); gap:26px; }
+  .project-card{
+    background:linear-gradient(180deg,var(--surface),var(--bg-2)); border:1px solid var(--border); border-radius:var(--radius-lg);
+    padding:32px; transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease; will-change:transform;
+  }
+  .project-card:hover{ border-color:rgba(99,102,241,0.4); box-shadow:0 24px 48px -24px rgba(99,102,241,0.35); }
+  .project-card .p-kicker{ font-family:var(--font-mono); font-size:12px; color:var(--accent-2); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px; }
+  .project-card h3{ font-size:21px; margin-bottom:16px; }
+  .p-block{ margin-bottom:16px; }
+  .p-block .p-label{ font-size:11.5px; text-transform:uppercase; letter-spacing:0.08em; color:var(--text-muted); font-weight:600; margin-bottom:6px; }
+  .p-block p{ color:var(--text-secondary); font-size:14.5px; line-height:1.65; }
+  .p-stack{ display:flex; flex-wrap:wrap; gap:7px; margin-top:20px; }
+
+  /* ---------- Achievements / Certs ---------- */
+  .cert-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:20px; margin-bottom:60px; }
+  .cert-card{
+    background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:26px;
+    display:flex; gap:18px; align-items:flex-start; transition:transform .25s ease, border-color .25s ease;
+  }
+  .cert-card:hover{ transform:translateY(-3px); border-color:var(--border-strong); }
+  .cert-icon{
+    width:46px; height:46px; border-radius:12px; background:var(--accent-soft); display:flex; align-items:center; justify-content:center;
+    flex-shrink:0; color:var(--accent-2);
+  }
+  .cert-card h4{ font-size:15.5px; margin-bottom:5px; }
+  .cert-card p{ font-size:13.5px; color:var(--text-muted); }
+
+  .achieve-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)); gap:18px; }
+  .achieve-card{
+    background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:22px;
+    border-left:3px solid var(--good);
+  }
+  .achieve-card .a-num{ font-family:var(--font-head); font-size:26px; font-weight:800; color:var(--good); }
+  .achieve-card .a-desc{ font-size:13.8px; color:var(--text-secondary); margin-top:6px; }
+
+  /* ---------- Showcase / impact ---------- */
+  .showcase-wrap{ display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start; }
+  .bar-compare{ display:grid; gap:26px; }
+  .bar-item .bar-top{ display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:8px; color:var(--text-secondary); }
+  .bar-item .bar-top strong{ color:var(--text-primary); }
+  .bar-track{ height:10px; background:rgba(255,255,255,0.06); border-radius:6px; overflow:hidden; position:relative; }
+  .bar-fill{ height:100%; border-radius:6px; background:linear-gradient(90deg,var(--accent),var(--accent-2)); width:0%; transition:width 1.4s cubic-bezier(.16,1,.3,1); }
+  .bar-fill.dim{ background:rgba(255,255,255,0.18); }
+
+  .counter-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+  .counter-card{
+    background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; text-align:left;
+  }
+  .counter-card .c-num{ font-family:var(--font-head); font-size:32px; font-weight:800; color:var(--text-primary); }
+  .counter-card .c-num .unit{ font-size:20px; color:var(--accent-2); }
+  .counter-card .c-label{ font-size:12.5px; color:var(--text-muted); margin-top:6px; }
+
+  /* ---------- Resume download banner ---------- */
+  .resume-banner{
+    background:linear-gradient(135deg, rgba(99,102,241,0.16), rgba(34,211,238,0.1));
+    border:1px solid rgba(99,102,241,0.3); border-radius:var(--radius-lg);
+    padding:56px; display:flex; align-items:center; justify-content:space-between; gap:30px; flex-wrap:wrap;
+  }
+  .resume-banner h2{ font-size:28px; margin-bottom:10px; }
+  .resume-banner p{ color:var(--text-secondary); max-width:480px; }
+
+  /* ---------- Contact ---------- */
+  .contact-wrap{ display:grid; grid-template-columns:1.1fr 0.9fr; gap:60px; }
+  .contact-links{ display:grid; gap:14px; }
+  .contact-link{
+    display:flex; align-items:center; gap:16px; padding:18px 22px; border:1px solid var(--border); border-radius:var(--radius-md);
+    background:var(--surface); transition:all .2s ease;
+  }
+  .contact-link:hover{ border-color:var(--accent-2); background:var(--surface-2); transform:translateX(4px); }
+  .contact-link .ic{ width:40px; height:40px; border-radius:10px; background:var(--accent-soft); display:flex; align-items:center; justify-content:center; color:var(--accent-2); flex-shrink:0; }
+  .contact-link .cl-label{ font-size:12px; color:var(--text-muted); }
+  .contact-link .cl-value{ font-size:15px; font-weight:600; }
+  .copy-note{ font-size:12px; color:var(--good); margin-left:auto; opacity:0; transition:opacity .2s ease; }
+  .copy-note.show{ opacity:1; }
+
+  .availability{
+    background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:32px;
+    display:flex; flex-direction:column; gap:18px;
+  }
+  .status-pill{ display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:600; color:var(--good); }
+  .status-pill .pulse{ width:8px; height:8px; border-radius:50%; background:var(--good); position:relative; }
+  .status-pill .pulse::after{
+    content:''; position:absolute; inset:-4px; border-radius:50%; border:1px solid var(--good); animation:pulse 2s ease-out infinite;
+  }
+  @keyframes pulse{ 0%{ transform:scale(0.6); opacity:1;} 100%{ transform:scale(1.8); opacity:0;} }
+
+  /* ---------- Footer ---------- */
+  footer{ border-top:1px solid var(--border); padding:44px 0; }
+  .footer-inner{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+  .footer-links{ display:flex; gap:22px; }
+  .footer-links a{ font-size:13.5px; color:var(--text-muted); }
+  .footer-links a:hover{ color:var(--text-primary); }
+  .footer-note{ font-size:12.5px; color:var(--text-muted); }
+
+  /* ---------- Back to top ---------- */
+  #back-to-top{
+    position:fixed; bottom:28px; right:28px; z-index:900; width:46px; height:46px; border-radius:50%;
+    background:var(--surface-2); border:1px solid var(--border-strong); color:var(--text-primary); cursor:pointer;
+    display:flex; align-items:center; justify-content:center; opacity:0; pointer-events:none; transform:translateY(12px);
+    transition:opacity .25s ease, transform .25s ease;
+  }
+  #back-to-top.show{ opacity:1; pointer-events:auto; transform:translateY(0); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:980px){
+    .about-grid, .showcase-wrap, .contact-wrap{ grid-template-columns:1fr; gap:40px; }
+    .hero-stats{ grid-template-columns:repeat(2,1fr); }
+  }
+  @media (max-width:820px){
+    nav.primary-links{ display:none; }
+    .nav-cta-buttons{ display:none; }
+    .nav-toggle{ display:flex; }
+    .section{ padding:88px 0; }
+    .hero{ padding:150px 0 90px; min-height:auto; }
+    .resume-banner{ padding:36px; flex-direction:column; text-align:center; }
+    .resume-banner p{ max-width:100%; }
+  }
+  @media (max-width:560px){
+    .hero-stats{ grid-template-columns:repeat(2,1fr); gap:22px; }
+    .counter-grid{ grid-template-columns:1fr; }
+    .cta-row .btn{ width:100%; }
+  }
+
+  /* Mobile menu panel */
+  .mobile-panel{
+    position:fixed; inset:0 0 0 auto; width:min(340px,84vw); background:var(--bg-2); border-left:1px solid var(--border);
+    z-index:1200; transform:translateX(100%); transition:transform .3s ease; padding:28px; display:flex; flex-direction:column; gap:22px;
+  }
+  .mobile-panel.open{ transform:translateX(0); }
+  .mobile-panel a{ font-size:17px; font-weight:600; }
+  .mobile-panel .close-btn{ align-self:flex-end; background:none; border:none; color:var(--text-primary); cursor:pointer; }
+  .backdrop{ position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:1150; opacity:0; pointer-events:none; transition:opacity .3s ease; }
+  .backdrop.open{ opacity:1; pointer-events:auto; }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+<div id="scroll-progress"></div>
+
+<header class="site-nav" id="site-nav">
+  <div class="container nav-inner">
+    <a href="#top" class="logo" aria-label="Bala Krishna Kalavakunta — home">
+      <span class="logo-mark">BK</span> Kalavakunta
+    </a>
+    <nav class="primary-links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#showcase">Impact</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <span class="nav-cta-buttons">
+        <a class="btn btn-ghost btn-sm" href="resume-bala-krishna-kalavakunta.pdf" download>Resume</a>
+        <a class="btn btn-primary btn-sm" href="#contact">Get in Touch</a>
+      </span>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-panel">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="backdrop" id="backdrop"></div>
+<div class="mobile-panel" id="mobile-panel">
+  <button class="close-btn" id="close-panel" aria-label="Close menu">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#showcase">Impact</a>
+  <a href="#resume">Resume</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="eyebrow">AI/ML Engineer @ Meta · San Francisco, CA</p>
+      <h1>Bala Krishna Kalavakunta</h1>
+      <p class="role-line"><span id="typewriter">Generative AI &amp; Agentic Systems</span><span class="cursor" aria-hidden="true"></span></p>
+      <p class="value-prop">I build production Machine Learning and Generative AI systems — from agentic tooling serving 5M+ daily inference requests at Meta, to multi‑terabyte MLOps platforms at Flipkart running at 99.9% availability. 6+ years turning research-grade AI into reliable, scaled infrastructure.</p>
+      <div class="cta-row">
+        <a href="#experience" class="btn btn-primary">View Experience
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="resume-bala-krishna-kalavakunta.pdf" download class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+          Download Resume
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num" data-count="6" data-suffix="+">0</div><div class="stat-label">Years Experience</div></div>
+        <div class="stat"><div class="stat-num" data-count="5" data-suffix="M+">0</div><div class="stat-label">Daily Inference Requests</div></div>
+        <div class="stat"><div class="stat-num" data-count="10000" data-suffix="+">0</div><div class="stat-label">Engineer Org Served</div></div>
+        <div class="stat"><div class="stat-num" data-count="99.9" data-suffix="%">0</div><div class="stat-label">Platform Availability</div></div>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">Scroll <span>↓</span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">About Me</p>
+        <h2>Engineering AI systems that hold up in production</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text" data-reveal>
+          <p>I'm an <strong>AI/ML Engineer</strong> with 6+ years of experience building and running production Machine Learning and Generative AI systems. My work spans <strong>agentic AI</strong>, <strong>retrieval-augmented generation (RAG)</strong>, <strong>LLM fine-tuning and evaluation</strong>, <strong>inference optimization</strong>, and <strong>enterprise MLOps</strong> for personalization using behavioral data.</p>
+          <p>At <strong>Meta</strong>, I contribute to code-aware AI systems built on gRPC that serve over <strong>5 million daily inference requests</strong> for a <strong>10,000+ engineer organization</strong> — covering everything from agentic tool-calling in IDE workflows to release controls and production observability.</p>
+          <p>Earlier, at <strong>Flipkart</strong>, I built AWS-based ML platforms that handled multi-terabyte pipelines, automated model delivery, contextual bandits, and demand forecasting at a <strong>99.9% availability</strong> target.</p>
+          <p>I hold a Master of Science in Information Systems from <strong>Saint Louis University</strong> and a Bachelor of Engineering in Electrical &amp; Communication Engineering from <strong>MTIET, India</strong>.</p>
+        </div>
+        <div data-reveal data-reveal-delay="2">
+          <div class="facts-card">
+            <div class="avatar-wrap">
+              <div class="avatar" id="avatar-slot">BK</div>
+            </div>
+            <dl>
+              <div class="fact"><dt>Location</dt><dd>San Francisco, CA</dd></div>
+              <div class="fact"><dt>Role</dt><dd>AI/ML Engineer, Meta</dd></div>
+              <div class="fact"><dt>Focus</dt><dd>Agentic AI · RAG · LLM Infra</dd></div>
+              <div class="fact"><dt>Education</dt><dd>M.S. Information Systems, Saint Louis University</dd></div>
+              <div class="fact"><dt>Email</dt><dd><a href="mailto:krsnakkalavakunta@gmail.com">krsnakkalavakunta@gmail.com</a></dd></div>
+              <div class="fact"><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/kalavakunta" target="_blank" rel="noopener">linkedin.com/in/kalavakunta</a></dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills" style="background:var(--bg-2);">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Skills &amp; Technologies</p>
+        <h2>A full-stack AI/ML toolbox</h2>
+        <p class="lead">From model training and fine-tuning to inference infrastructure and cloud-scale MLOps.</p>
+      </div>
+      <div class="skill-filters" id="skill-filters" data-reveal role="tablist" aria-label="Filter skills by category">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" data-filter="lang" role="tab" aria-selected="false">Languages</button>
+        <button class="filter-btn" data-filter="llm" role="tab" aria-selected="false">LLMs &amp; Agentic AI</button>
+        <button class="filter-btn" data-filter="rag" role="tab" aria-selected="false">RAG</button>
+        <button class="filter-btn" data-filter="train" role="tab" aria-selected="false">Training</button>
+        <button class="filter-btn" data-filter="infer" role="tab" aria-selected="false">Inference</button>
+        <button class="filter-btn" data-filter="cloud" role="tab" aria-selected="false">Cloud &amp; Data</button>
+        <button class="filter-btn" data-filter="devops" role="tab" aria-selected="false">DevOps</button>
+      </div>
+      <div class="skills-grid" id="skills-grid">
+        <div class="skill-card" data-cat="lang" data-reveal>
+          <h3><span class="dot"></span>Programming Languages</h3>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">Java</span><span class="tag">Go</span><span class="tag">Rust</span>
+          </div>
+        </div>
+        <div class="skill-card" data-cat="llm" data-reveal>
+          <h3><span class="dot"></span>LLMs &amp; Agentic AI</h3>
+          <div class="tag-row">
+            <span class="tag">Azure OpenAI</span><span class="tag">AWS Bedrock</span><span class="tag">Anthropic Claude API</span><span class="tag">Llama 3</span><span class="tag">Mistral</span><span class="tag">Gemma</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">LlamaIndex</span><span class="tag">AutoGen</span><span class="tag">MCP</span><span class="tag">NeMo Guardrails</span><span class="tag">Prompt Engineering</span><span class="tag">Function Calling</span><span class="tag">Structured Outputs</span>
+          </div>
+        </div>
+        <div class="skill-card" data-cat="rag" data-reveal>
+          <h3><span class="dot"></span>Retrieval &amp; RAG</h3>
+          <div class="tag-row">
+            <span class="tag">Pgvector</span><span class="tag">FAISS</span><span class="tag">Pinecone</span><span class="tag">Weaviate</span><span class="tag">Embeddings</span><span class="tag">Semantic Search</span><span class="tag">Retrieval Evaluation</span>
+          </div>
+        </div>
+        <div class="skill-card" data-cat="train" data-reveal>
+          <h3><span class="dot"></span>Model Training &amp; Fine-Tuning</h3>
+          <div class="tag-row">
+            <span class="tag">PyTorch</span><span class="tag">Hugging Face Transformers</span><span class="tag">LoRA</span><span class="tag">QLoRA</span><span class="tag">RLHF</span><span class="tag">DPO</span><span class="tag">FSDP</span><span class="tag">GPTQ</span><span class="tag">GGUF</span><span class="tag">Instruction Tuning</span>
+          </div>
+        </div>
+        <div class="skill-card" data-cat="infer" data-reveal>
+          <h3><span class="dot"></span>Inference &amp; Evaluation</h3>
+          <div class="tag-row">
+            <span class="tag">vLLM</span><span class="tag">TensorRT</span><span class="tag">TorchServe</span><span class="tag">Triton Inference Server</span><span class="tag">KV-Cache Optimization</span><span class="tag">Flash Attention</span><span class="tag">Speculative Decoding</span><span class="tag">Ragas</span><span class="tag">LangSmith</span><span class="tag">Langfuse</span><span class="tag">Weights &amp; Biases</span><span class="tag">HumanEval</span><span class="tag">MMLU</span><span class="tag">MT-Bench</span>
+          </div>
+        </div>
+        <div class="skill-card" data-cat="cloud" data-reveal>
+          <h3><span class="dot"></span>Cloud &amp; Data Infrastructure</h3>
+          <div class="tag-row">
+            <span class="tag">AWS SageMaker</span><span class="tag">AWS Glue</span><span class="tag">Kinesis</span><span class="tag">Redshift</span><span class="tag">S3</span><span class="tag">GCP Vertex AI</span><span class="tag">Azure</span><span class="tag">CodePipeline</span><span class="tag">MLflow</span><span class="tag">Kubeflow</span><span class="tag">Ray</span><span class="tag">Databricks</span><span class="tag">Airflow</span><span class="tag">Spark</span><span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-card" data-cat="devops" data-reveal>
+          <h3><span class="dot"></span>DevOps &amp; Observability</h3>
+          <div class="tag-row">
+            <span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Helm</span><span class="tag">Terraform</span><span class="tag">CI/CD</span><span class="tag">Grafana</span><span class="tag">Kibana</span><span class="tag">Git</span><span class="tag">Apache</span><span class="tag">MLOps</span><span class="tag">Microservices</span>
+          </div>
+        </div>
+        <div class="skill-card" data-cat="lang" data-reveal>
+          <h3><span class="dot"></span>Backend &amp; Frameworks</h3>
+          <div class="tag-row">
+            <span class="tag">React</span><span class="tag">REST</span><span class="tag">gRPC</span><span class="tag">Ruby on Rails</span><span class="tag">Express.js</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Professional Experience</p>
+        <h2>Where I've built &amp; shipped</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item" data-reveal>
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="tl-head">
+            <span class="tl-role">AI/ML Engineer — Agentic Systems &amp; LLM Infrastructure</span>
+            <span class="tl-date">Jan 2025 — Present</span>
+          </div>
+          <div class="tl-org">Meta <span>· San Francisco, CA</span></div>
+          <ul class="tl-bullets">
+            <li>Designed and shipped code-aware agentic AI capabilities with LangChain, PyTorch, and Hugging Face, bringing tool calling, multi-step reasoning, and controlled execution paths into IDE and command-line workflows.</li>
+            <li>Contributed to a <strong>35% developer productivity gain</strong> across a 10,000+ engineer organization.</li>
+            <li>Developed a RAG pipeline for AI-assisted CI/CD troubleshooting that pulls context from build logs, compiler output, stack traces, test failures, and engineering documentation using FAISS and pgvector, cutting failure investigation time by <strong>40%</strong>.</li>
+            <li>Built an end-to-end LoRA and QLoRA fine-tuning workflow on Hugging Face Transformers with Weights &amp; Biases tracking, using training data curated from code changes, compiler errors, debugging traces, and validated fixes.</li>
+            <li>Reduced <strong>p95 inference latency by 30%</strong> at over 5 million daily requests by trimming prompt context, tuning KV-cache use, managing token budgets, and moving to asynchronous request orchestration on Triton Server.</li>
+            <li>Rolled out release controls including automated validation gates, canary rollouts, prompt regression checks, and rollback procedures, with Langfuse, Grafana, and Kibana tracing for latency analysis and incident investigation.</li>
+            <li>Created event-driven backend services with asynchronous HTTP APIs, gRPC message queues, and stateless microservices on Kubernetes, maintaining p99 SLOs through autoscaling, alerting, and on-call support.</li>
+            <li>Set up repeatable model evaluation with Ragas, HumanEval-style tasks, and prompt regression suites. Ran <strong>500+ offline cases</strong> and lifted task success by <strong>25%</strong> on code generation and debugging use cases.</li>
+            <li>Added guardrails and deterministic execution boundaries for tool-enabled workflows — input validation, structured outputs, permission checks, failure handling, and human review for higher-risk actions.</li>
+          </ul>
+        </div>
+        <div class="tl-item" data-reveal>
+          <span class="tl-dot" aria-hidden="true"></span>
+          <div class="tl-head">
+            <span class="tl-role">MLOps Engineer — ML Platform &amp; Infrastructure</span>
+            <span class="tl-date">Jul 2018 — May 2023</span>
+          </div>
+          <div class="tl-org">Flipkart <span>· Bengaluru, India</span></div>
+          <ul class="tl-bullets">
+            <li>Standardized ML delivery workflows with MLflow, Docker, Kubernetes, and AWS SageMaker, cutting the typical model release cycle from <strong>10 days to 6</strong> — a 40% speedup.</li>
+            <li>Developed real-time and batch pipelines with Amazon Kinesis, AWS Glue, and S3 across demand, inventory, catalog, and transaction signals, helping teams spot changes 2–3 hours earlier than before.</li>
+            <li>Automated CI/CD with GitHub Actions and AWS CodePipeline for unit testing, data validation, model checks, and staging-to-production promotion, cutting rollback incidents by <strong>30%</strong> and taking deployments from days to hours.</li>
+            <li>Put governance and security practices in place covering schema enforcement, lineage, audit logging, encrypted storage, and access control — partnering with data science, engineering, and product teams.</li>
+            <li>Owned core components of an AWS-based ML platform handling automated training, experiment tracking, versioning, validation, deployment, and monitoring across multi-terabyte datasets at a <strong>99.9% availability</strong> target.</li>
+            <li>Built model training and feature processing pipelines on PySpark, Apache Spark, AWS Glue, Redshift, and S3, cutting model training time by <strong>30%</strong>.</li>
+            <li>Productionized demand forecasting models on scikit-learn and XGBoost with automated feature validation and monitoring — improving forecast accuracy by <strong>18%</strong> and cutting forecast error 15–20% in high-volume categories.</li>
+            <li>Set up model and data observability with Grafana, Kibana, drift detection, and data quality alerts, helping bring production incidents down <strong>25%</strong>.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects" style="background:var(--bg-2);">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Projects &amp; Case Studies</p>
+        <h2>Independent &amp; academic deep-dives</h2>
+        <p class="lead">Applied research projects exploring agentic evaluation and distributed LLM serving.</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card" data-reveal>
+          <p class="p-kicker">Capstone · Saint Louis University</p>
+          <h3>Agentic RAG Evaluation Platform</h3>
+          <div class="p-block">
+            <div class="p-label">Approach</div>
+            <p>Built a multi-agent retrieval and evaluation system using LangChain, LangGraph, and AutoGen, indexing document collections in Pinecone and Weaviate for comparative retrieval benchmarking against FAISS baselines.</p>
+          </div>
+          <div class="p-block">
+            <div class="p-label">Safety &amp; Tuning</div>
+            <p>Applied NeMo Guardrails for input/output safety checks with explainability features, and ran DPO-based preference tuning on an RLHF-labeled dataset to cut hallucination rate on out-of-scope queries.</p>
+          </div>
+          <div class="p-block">
+            <div class="p-label">Observability</div>
+            <p>Instrumented the pipeline with Langfuse for trajectory tracing and automated regression evaluation across model versions — implementing monitoring workflows later applied in production settings.</p>
+          </div>
+          <div class="p-stack">
+            <span class="tag">LangGraph</span><span class="tag">AutoGen</span><span class="tag">Pinecone</span><span class="tag">Weaviate</span><span class="tag">FAISS</span><span class="tag">NeMo Guardrails</span><span class="tag">DPO / RLHF</span><span class="tag">Langfuse</span>
+          </div>
+        </div>
+        <div class="project-card" data-reveal data-reveal-delay="1">
+          <p class="p-kicker">Independent Project</p>
+          <h3>Distributed LLM Serving &amp; Quantization Benchmark</h3>
+          <div class="p-block">
+            <div class="p-label">Training</div>
+            <p>Fine-tuned open source models with FSDP-based distributed training and compared GPTQ and GGUF quantization formats for inference footprint versus accuracy trade-offs in serving environments.</p>
+          </div>
+          <div class="p-block">
+            <div class="p-label">Serving</div>
+            <p>Deployed and load-tested serving configurations across TorchServe and vLLM behind a gRPC interface with performance optimization, orchestrating pipelines with Ray and Kubeflow.</p>
+          </div>
+          <div class="p-block">
+            <div class="p-label">Infrastructure</div>
+            <p>Codified the infrastructure with Terraform for repeatable teardown and rebuild across environments.</p>
+          </div>
+          <div class="p-stack">
+            <span class="tag">FSDP</span><span class="tag">GPTQ</span><span class="tag">GGUF</span><span class="tag">TorchServe</span><span class="tag">vLLM</span><span class="tag">gRPC</span><span class="tag">Ray</span><span class="tag">Kubeflow</span><span class="tag">Terraform</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS & CERTIFICATIONS -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Achievements &amp; Certifications</p>
+        <h2>Credentials &amp; measurable outcomes</h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card" data-reveal>
+          <div class="cert-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15l-5.5 3 1-6-4.5-4 6-1L12 2l3 5 6 1-4.5 4 1 6z"/></svg></div>
+          <div><h4>Google Professional Machine Learning Engineer</h4><p>Google Cloud Certification</p></div>
+        </div>
+        <div class="cert-card" data-reveal data-reveal-delay="1">
+          <div class="cert-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15l-5.5 3 1-6-4.5-4 6-1L12 2l3 5 6 1-4.5 4 1 6z"/></svg></div>
+          <div><h4>Microsoft Certified: Azure AI Engineer Associate</h4><p>Microsoft Certification</p></div>
+        </div>
+        <div class="cert-card" data-reveal data-reveal-delay="2">
+          <div class="cert-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15l-5.5 3 1-6-4.5-4 6-1L12 2l3 5 6 1-4.5 4 1 6z"/></svg></div>
+          <div><h4>AWS Certified Machine Learning – Specialty</h4><p>Amazon Web Services Certification</p></div>
+        </div>
+      </div>
+
+      <div class="achieve-grid">
+        <div class="achieve-card" data-reveal><div class="a-num">+35%</div><div class="a-desc">Developer productivity gain across a 10,000+ engineer org at Meta</div></div>
+        <div class="achieve-card" data-reveal data-reveal-delay="1"><div class="a-num">−40%</div><div class="a-desc">Failure investigation time via RAG-based CI/CD troubleshooting at Meta</div></div>
+        <div class="achieve-card" data-reveal data-reveal-delay="2"><div class="a-num">−30%</div><div class="a-desc">P95 inference latency at 5M+ daily requests at Meta</div></div>
+        <div class="achieve-card" data-reveal data-reveal-delay="3"><div class="a-num">+25%</div><div class="a-desc">Task success lift on code generation/debugging across 500+ eval cases</div></div>
+        <div class="achieve-card" data-reveal><div class="a-num">10→6 days</div><div class="a-desc">Model release cycle shortened at Flipkart — 40% faster delivery</div></div>
+        <div class="achieve-card" data-reveal data-reveal-delay="1"><div class="a-num">+18%</div><div class="a-desc">Demand forecast accuracy improvement at Flipkart</div></div>
+        <div class="achieve-card" data-reveal data-reveal-delay="2"><div class="a-num">−30%</div><div class="a-desc">Rollback incidents after automating CI/CD at Flipkart</div></div>
+        <div class="achieve-card" data-reveal data-reveal-delay="3"><div class="a-num">−25%</div><div class="a-desc">Production incidents via observability &amp; drift detection at Flipkart</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK SHOWCASE / IMPACT -->
+  <section class="section" id="showcase" style="background:var(--bg-2);">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Portfolio &amp; Work Showcase</p>
+        <h2>Impact, by the numbers</h2>
+        <p class="lead">Quantified outcomes pulled directly from production work at Meta and Flipkart.</p>
+      </div>
+      <div class="showcase-wrap">
+        <div data-reveal>
+          <div class="bar-compare" id="bar-compare">
+            <div class="bar-item">
+              <div class="bar-top"><span>Model release cycle (Flipkart)</span><strong>10 → 6 days</strong></div>
+              <div class="bar-track"><div class="bar-fill dim" style="width:100%"></div><div class="bar-fill" data-target="60" style="position:absolute;top:0;left:0;"></div></div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-top"><span>P95 inference latency (Meta)</span><strong>−30%</strong></div>
+              <div class="bar-track"><div class="bar-fill dim" style="width:100%"></div><div class="bar-fill" data-target="70" style="position:absolute;top:0;left:0;"></div></div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-top"><span>Failure investigation time (Meta)</span><strong>−40%</strong></div>
+              <div class="bar-track"><div class="bar-fill dim" style="width:100%"></div><div class="bar-fill" data-target="60" style="position:absolute;top:0;left:0;"></div></div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-top"><span>Model training time (Flipkart)</span><strong>−30%</strong></div>
+              <div class="bar-track"><div class="bar-fill dim" style="width:100%"></div><div class="bar-fill" data-target="70" style="position:absolute;top:0;left:0;"></div></div>
+            </div>
+          </div>
+        </div>
+        <div data-reveal data-reveal-delay="2">
+          <div class="counter-grid">
+            <div class="counter-card"><div class="c-num" data-count="5" data-suffix="M+">0</div><div class="c-label">Daily inference requests served (Meta)</div></div>
+            <div class="counter-card"><div class="c-num" data-count="500" data-suffix="+">0</div><div class="c-label">Offline evaluation cases run (Meta)</div></div>
+            <div class="counter-card"><div class="c-num" data-count="99.9" data-suffix="%">0</div><div class="c-label">ML platform availability target (Flipkart)</div></div>
+            <div class="counter-card"><div class="c-num" data-count="25" data-suffix="%">0</div><div class="c-label">Task success lift on code gen/debugging (Meta)</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME DOWNLOAD -->
+  <section class="section" id="resume">
+    <div class="container">
+      <div class="resume-banner" data-reveal>
+        <div>
+          <h2>Want the full picture?</h2>
+          <p>Download my complete resume for a detailed breakdown of experience, skills, and education.</p>
+        </div>
+        <a href="resume-bala-krishna-kalavakunta.pdf" download class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+          Download Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact" style="background:var(--bg-2);">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Contact</p>
+        <h2>Let's build something worth shipping</h2>
+        <p class="lead">Open to conversations about agentic AI, LLM infrastructure, and MLOps roles.</p>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-links" data-reveal>
+          <a class="contact-link" href="mailto:krsnakkalavakunta@gmail.com" id="email-link">
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg></span>
+            <span><div class="cl-label">Email</div><div class="cl-value">krsnakkalavakunta@gmail.com</div></span>
+            <span class="copy-note" id="copy-note">Copied!</span>
+          </a>
+          <a class="contact-link" href="tel:+13145367343">
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg></span>
+            <span><div class="cl-label">Phone</div><div class="cl-value">+1 314-536-7343</div></span>
+          </a>
+          <a class="contact-link" href="https://linkedin.com/in/kalavakunta" target="_blank" rel="noopener">
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+            <span><div class="cl-label">LinkedIn</div><div class="cl-value">linkedin.com/in/kalavakunta</div></span>
+          </a>
+          <a class="contact-link" href="#top" aria-label="San Francisco, CA">
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span><div class="cl-label">Location</div><div class="cl-value">San Francisco, CA</div></span>
+          </a>
+        </div>
+        <div data-reveal data-reveal-delay="2">
+          <div class="availability">
+            <span class="status-pill"><span class="pulse"></span>Open to select opportunities</span>
+            <p style="color:var(--text-secondary); font-size:14.5px;">Currently building agentic AI systems at Meta. Happy to connect about roles or collaborations in Generative AI, LLM infrastructure, and MLOps.</p>
+            <a href="mailto:krsnakkalavakunta@gmail.com" class="btn btn-primary" style="justify-content:center;">Email Me Directly</a>
+            <a href="resume-bala-krishna-kalavakunta.pdf" download class="btn btn-ghost" style="justify-content:center;">Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span class="footer-note">© <span id="year"></span> Bala Krishna Kalavakunta. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="mailto:krsnakkalavakunta@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/kalavakunta" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="resume-bala-krishna-kalavakunta.pdf" download>Resume</a>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function(){
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Scroll progress
+  var progress = document.getElementById('scroll-progress');
+  var nav = document.getElementById('site-nav');
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+    progress.style.width = scrolled + '%';
+    nav.classList.toggle('scrolled', h.scrollTop > 10);
+    backToTop.classList.toggle('show', h.scrollTop > 600);
+  }
+  document.addEventListener('scroll', onScroll, { passive:true });
+
+  // Mobile menu
+  var toggle = document.getElementById('nav-toggle');
+  var panel = document.getElementById('mobile-panel');
+  var backdrop = document.getElementById('backdrop');
+  var closeBtn = document.getElementById('close-panel');
+  function openPanel(){ panel.classList.add('open'); backdrop.classList.add('open'); toggle.setAttribute('aria-expanded','true'); }
+  function closePanel(){ panel.classList.remove('open'); backdrop.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+  toggle.addEventListener('click', openPanel);
+  closeBtn.addEventListener('click', closePanel);
+  backdrop.addEventListener('click', closePanel);
+  panel.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closePanel); });
+
+  // Active nav link on scroll
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('nav.primary-links a');
+  var navObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id = entry.target.getAttribute('id');
+        navLinks.forEach(function(l){
+          l.removeAttribute('aria-current');
+          if(l.getAttribute('href') === '#' + id) l.setAttribute('aria-current','true');
+        });
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+  sections.forEach(function(s){ navObserver.observe(s); });
+
+  // Reveal on scroll
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  var revealObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('in-view');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(function(el){ revealObserver.observe(el); });
+
+  // Counters
+  function animateCounter(el){
+    var target = parseFloat(el.getAttribute('data-count'));
+    var suffix = el.getAttribute('data-suffix') || '';
+    var isDecimal = target % 1 !== 0;
+    var duration = 1400;
+    var start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      var val = target * eased;
+      el.textContent = (isDecimal ? val.toFixed(1) : Math.floor(val).toLocaleString()) + suffix;
+      if(progress < 1) requestAnimationFrame(step);
+      else el.textContent = (isDecimal ? target.toFixed(1) : target.toLocaleString()) + suffix;
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll('[data-count]');
+  var counterObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        animateCounter(entry.target);
+        counterObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  counters.forEach(function(c){ counterObserver.observe(c); });
+
+  // Bar fills
+  var bars = document.querySelectorAll('.bar-fill[data-target]');
+  var barObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.style.width = entry.target.getAttribute('data-target') + '%';
+        barObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  bars.forEach(function(b){ barObserver.observe(b); });
+
+  // Typewriter
+  var roles = ['Generative AI & Agentic Systems', 'RAG & LLM Infrastructure', 'Inference Optimization at Scale', 'Enterprise MLOps'];
+  var twEl = document.getElementById('typewriter');
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduceMotion){
+    var ri = 0, ci = 0, deleting = false;
+    function tick(){
+      var word = roles[ri];
+      if(!deleting){
+        ci++;
+        twEl.textContent = word.slice(0, ci);
+        if(ci === word.length){ deleting = true; setTimeout(tick, 1600); return; }
+      } else {
+        ci--;
+        twEl.textContent = word.slice(0, ci);
+        if(ci === 0){ deleting = false; ri = (ri + 1) % roles.length; }
+      }
+      setTimeout(tick, deleting ? 35 : 55);
+    }
+    setTimeout(tick, 900);
+  }
+
+  // Skill filters
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var skillCards = document.querySelectorAll('.skill-card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active'); btn.setAttribute('aria-selected','true');
+      var f = btn.getAttribute('data-filter');
+      skillCards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  // Copy email
+  var emailLink = document.getElementById('email-link');
+  var copyNote = document.getElementById('copy-note');
+  emailLink.addEventListener('click', function(e){
+    if(navigator.clipboard){
+      e.preventDefault();
+      navigator.clipboard.writeText('krsnakkalavakunta@gmail.com').then(function(){
+        copyNote.classList.add('show');
+        setTimeout(function(){ copyNote.classList.remove('show'); }, 1800);
+        setTimeout(function(){ window.location.href = 'mailto:krsnakkalavakunta@gmail.com'; }, 250);
+      });
+    }
+  });
+
+  // Project card tilt (subtle)
+  if(!reduceMotion && window.matchMedia('(pointer:fine)').matches){
+    document.querySelectorAll('.project-card').forEach(function(card){
+      card.addEventListener('mousemove', function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = 'perspective(800px) rotateX(' + (-y * 3) + 'deg) rotateY(' + (x * 3) + 'deg) translateY(-2px)';
+      });
+      card.addEventListener('mouseleave', function(){ card.style.transform = ''; });
+    });
+  }
+
+  // Back to top
+  var backToTop = document.getElementById('back-to-top');
+  backToTop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior: reduceMotion ? 'auto' : 'smooth' }); });
+})();
+</script>
+</body>
+</html>
